@@ -521,6 +521,13 @@ p{margin:0;}
   .step{padding-right:0;}
 }
 </style>
+<link rel="stylesheet" href="zg/zg.css">
+<link rel="alternate" hreflang="sq" href="https://zonesecurity.zonegroup-ks.com/">
+<link rel="alternate" hreflang="en" href="https://zonesecurity.zonegroup-ks.com/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://zonesecurity.zonegroup-ks.com/">
+<!-- ZONE GROUP: language (SQ default / EN) — see zg/zg-i18n.js and i18n/en.js -->
+<script src="zg/zg-i18n.js"></script>
+<script src="i18n/en.js"></script>
 </head>
 <body>
 
@@ -1613,9 +1620,9 @@ p{margin:0;}
             <label for="objekti">Lloji i objektit</label>
             <select id="objekti" name="objekti">
               <option value="">Zgjidhni llojin</option>
-              <option>Shtëpi</option><option>Banesë</option><option>Zyre</option>
-              <option>Dyqan</option><option>Objekt komercial</option><option>Depo</option>
-              <option>Objekt industrial</option><option>Tjetër</option>
+              <option value="Shtëpi">Shtëpi</option><option value="Banesë">Banesë</option><option value="Zyre">Zyre</option>
+              <option value="Dyqan">Dyqan</option><option value="Objekt komercial">Objekt komercial</option><option value="Depo">Depo</option>
+              <option value="Objekt industrial">Objekt industrial</option><option value="Tjetër">Tjetër</option>
             </select>
             <span class="err">Zgjidhni llojin e objektit.</span>
           </div>
@@ -1623,10 +1630,10 @@ p{margin:0;}
             <label for="sherbimi">Shërbimi që ju intereson</label>
             <select id="sherbimi" name="sherbimi">
               <option value="">Zgjidhni shërbimin</option>
-              <option>Kamera CCTV</option><option>Video-mbikëqyrje</option>
-              <option>Sistem alarmi</option><option>Interfon ose video-interfon</option>
-              <option>Kontroll i qasjes</option><option>Mirëmbajtje e sistemit ekzistues</option>
-              <option>Nuk jam i sigurt — më këshilloni</option>
+              <option value="Kamera CCTV">Kamera CCTV</option><option value="Video-mbikëqyrje">Video-mbikëqyrje</option>
+              <option value="Sistem alarmi">Sistem alarmi</option><option value="Interfon ose video-interfon">Interfon ose video-interfon</option>
+              <option value="Kontroll i qasjes">Kontroll i qasjes</option><option value="Mirëmbajtje e sistemit ekzistues">Mirëmbajtje e sistemit ekzistues</option>
+              <option value="Nuk jam i sigurt — më këshilloni">Nuk jam i sigurt — më këshilloni</option>
             </select>
             <span class="err">Zgjidhni shërbimin që ju intereson.</span>
           </div>
@@ -1876,5 +1883,6 @@ form.addEventListener('submit', async (e) => {
 /* ---------- footer year ---------- */
 document.getElementById('year').textContent = new Date().getFullYear();
 </script>
+<script src="zg/zg-nav.js" data-company="security" data-fixed=".nav"></script>
 </body>
 </html>
