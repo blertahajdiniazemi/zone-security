@@ -136,13 +136,10 @@ window.ZGI18N && ZGI18N.add({
     "Ju kontaktojmë brenda 24 orëve në numrin që latë.": "We will contact you within 24 hours at the number you provided.",
     "Mos e plotësoni këtë fushë": "Do not fill in this field",
     "Emri dhe mbiemri": "Full name",
-    "Emri Mbiemri": "First and last name",
     "Shkruani emrin dhe mbiemrin.": "Enter your first and last name.",
     "Numri i telefonit": "Phone number",
-    "Numri juaj i telefonit": "Your phone number",
     "Shkruani një numër telefoni të vlefshëm.": "Enter a valid phone number.",
     "(opsionale)": "(optional)",
-    "emri@shembull.com": "name@example.com",
     "Shkruani një adresë emaili të vlefshme.": "Enter a valid email address.",
     "Qyteti": "City",
     "p.sh. Prishtinë": "e.g. Prishtina",
@@ -183,6 +180,15 @@ window.ZGI18N && ZGI18N.add({
     "Formulari ende nuk është konfiguruar për dërgim. Vendosni Formspree Form ID në index.html.": "The form is not yet set up for sending. Add the Formspree Form ID in index.html.",
     "Duke dërguar...": "Sending...",
     "Kërkesa nuk u dërgua. Ju lutemi provoni përsëri ose na telefononi.": "The request was not sent. Please try again or call us."
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "emri@kompania.com": "name@company.com"
+    }
   },
   /* Whole elements whose sentence runs through inline tags */
   html: {
