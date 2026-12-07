@@ -420,7 +420,8 @@ p{margin:0;}
 .field input:focus,.field select:focus,.field textarea:focus{
   outline:none;border-color:var(--signal);box-shadow:0 0 0 3px var(--signal-wash);
 }
-.field input::placeholder,.field textarea::placeholder{color:#5C7086;}
+/* Form hints: muted but readable (5:1 on the field), same treatment on every Zone Group form. */
+.field input::placeholder,.field textarea::placeholder{color:#7E8288;opacity:1;}
 .field.has-error input,.field.has-error select{border-color:#E5484D;}
 .err{display:none;font-size:.8rem;color:#F4767A;margin-top:7px;}
 .field.has-error .err{display:block;}
@@ -1591,13 +1592,13 @@ p{margin:0;}
 
         <div class="form__row">
           <div class="field" data-field>
-            <label for="emri">Emri dhe mbiemri</label>
-            <input type="text" id="emri" name="emri" placeholder="Emri Mbiemri" autocomplete="name">
+            <label for="emri">Emri dhe mbiemri <span>*</span></label>
+            <input type="text" id="emri" name="emri" placeholder="Emri dhe mbiemri" autocomplete="name">
             <span class="err">Shkruani emrin dhe mbiemrin.</span>
           </div>
           <div class="field" data-field>
             <label for="telefoni">Numri i telefonit</label>
-            <input type="tel" id="telefoni" name="telefoni" placeholder="Numri juaj i telefonit" autocomplete="tel">
+            <input type="tel" id="telefoni" name="telefoni" placeholder="+383 4X XXX XXX" autocomplete="tel">
             <span class="err">Shkruani një numër telefoni të vlefshëm.</span>
           </div>
         </div>
@@ -1605,7 +1606,7 @@ p{margin:0;}
         <div class="form__row">
           <div class="field" data-field>
             <label for="email">Email <span style="text-transform:none;letter-spacing:0;">(opsionale)</span></label>
-            <input type="email" id="email" name="email" placeholder="emri@shembull.com" autocomplete="email">
+            <input type="email" id="email" name="email" placeholder="emri@kompania.com" autocomplete="email">
             <span class="err">Shkruani një adresë emaili të vlefshme.</span>
           </div>
           <div class="field" data-field>
